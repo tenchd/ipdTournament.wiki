@@ -17,6 +17,13 @@ This repo is the framework for an iterated Prisoner's Dilemma (hereafter IPD) to
 
 Each pair of user submissions will compete in an IPD game with standard payoffs, lasting for an unspecified number of rounds (think double digits).  At the end of the game the "points" each player has earned from their payoffs are added to a running total for their strategy.  The strategy with the highest average point total after all pairs of strategies have competed is the winner.
 
+Payoff matrix:
+
+| | P2 Cooperate|P2 Defect|
+| ------------- |:-------------:| -----:|
+|P1 Cooperate| P1 gets 3, P2 gets 3| P1 gets 0, P2 gets 5|
+|P1 Defect| P1 gets 5, P2 gets 0|P1 gets 1, P2 gets 1|
+
 ### Rules
 
 1. Don't be a jerk.  This competition is entirely for fun and there is no prize for winning other than bragging rights.  I'm an amateur and these rules won't cover every possible misdeed.  Use your best judgment, ask for clarification if necessary, etc.
