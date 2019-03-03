@@ -49,6 +49,7 @@ Deadline for submissions (and therefore the tournament date itself) TBD.
 If people enjoy this tournament, I may do it again with more complicated rules in the future.  Possible modifications include:
 * varying payoffs 
 * noisy actions
+* continuous action space and payoffs
 * allowing some sort of communication between players during a game
 * introducing human players (humans v humans, humans v bots)
 * an evolutionary modeling scenario where strategies reproduce by getting points and attempt to outnumber other strategies
