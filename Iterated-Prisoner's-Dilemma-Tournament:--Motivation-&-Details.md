@@ -38,11 +38,11 @@ Payoff matrix for each round:
 
 ### Submitting
 
-At the moment I'm just planning to have people email me submissions at dtench@protonmail.ch.  Put "IPDSUBMISSION" in the subject line please.  Format for submissions TBD.
+At the moment I'm just planning to have people email me submissions at dtench@protonmail.ch.  Put "IPDSUBMISSION" in the subject line please, and attach your submission as a .py file.
 
 In the meantime, email me to be added to an email list for announcements.
 
-Deadline for submissions (and therefore the tournament date itself) TBD.
+Deadline for submissions is March 30th at 11:59 pm EST.  Tournament results will be posted March 31st.
 
 ### Future Directions
 
