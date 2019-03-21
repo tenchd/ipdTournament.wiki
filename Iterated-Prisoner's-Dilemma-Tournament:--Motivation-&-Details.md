@@ -38,7 +38,7 @@ Payoff matrix for each round:
 
 ### Submitting
 
-At the moment I'm just planning to have people email me submissions at dtench@protonmail.ch.  Put "IPDSUBMISSION" in the subject line please, and attach your submission as a .py file.
+At the moment I'm just planning to have people email me submissions at dtench@protonmail.ch.  Put "IPDSUBMISSION" in the subject line please, and attach your submission as a .py file.  See the readme for detailed instructions for formatting your submission.
 
 In the meantime, email me to be added to an email list for announcements.
 
