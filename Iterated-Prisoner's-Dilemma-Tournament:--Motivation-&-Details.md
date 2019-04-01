@@ -43,6 +43,7 @@ At the moment I'm just planning to have people email me submissions at dtench@pr
 In the meantime, email me to be added to an email list for announcements.
 
 Deadline for submissions is March 30th at 11:59 pm EST.  Tournament results will be posted March 31st.
+UPDATE: Deadline extended to **April 8th at 11:59 pm EST**.  Results posted April 9th.
 
 ### Future Directions
 
